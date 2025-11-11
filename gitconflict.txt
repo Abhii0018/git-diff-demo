@@ -1,5 +1,5 @@
 line1
 line2
-line3
+chnge line 3 in branchB
 line4
 line5
